@@ -14,6 +14,8 @@ Dawn of Sorrow | x | x |
 Portrait of Ruin | x | x |
 Order of Ecclesia | x | x | Good ending, 100% glyphs
 Bloodstained | x | x | Good ending, 100% map, shards, demons
+Belmont's Curse | | |
+Bloodstained 2 | | |
 
 ---
 
