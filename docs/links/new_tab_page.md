@@ -27,3 +27,6 @@ welcome to <span id="prefix"></span>new tab<span id="suffix"></span><span id="cl
 - [KMTV](https://www.3newsnow.com/weather/weather-cams)
 - [KETV](https://www.ketv.com/article/skycams/8071873)
 - [WOWT](https://www.wowt.com/weather/cams/)
+
+## research
+- [OWH](https://infoweb.newsbank.com/explore/browse-multi?p=WORLDNEWS&t=favorite%3AOMAHAWH%21Omaha%2BWorld-Herald%2Band%2BOmaha%2BStar%2BHistorical%2Band%2BCurrent&action=browse)
