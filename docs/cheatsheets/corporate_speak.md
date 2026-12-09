@@ -47,3 +47,6 @@ status update|pulse check
 daily team meeting|huddle
 effective|impactful
 share info about x|be able to speak to x
+passive-aggressive angry email|nastygram
+actually start doing the plan|operationalize
+
